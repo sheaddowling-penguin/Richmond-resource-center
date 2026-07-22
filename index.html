@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A straightforward guide to housing, food, safety, counseling, debt, and financial-literacy resources in the Greater Richmond area.">
+  <title>Richmond Resource Center</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Richmond Resource Center home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>Richmond Resource Center</span>
+    </a>
+    <nav class="header-actions" aria-label="Primary navigation">
+      <button class="text-button" id="video-button" type="button">How to use this site</button>
+      <a class="help-now-button" href="#urgent-help">Urgent help</a>
+    </nav>
+  </header>
+
+  <aside class="urgent-strip" id="urgent-help" aria-label="Urgent support">
+    <strong>Need urgent help?</strong>
+    <a href="tel:911">Immediate danger: 911</a>
+    <a href="tel:988">Mental-health crisis: call or text 988</a>
+    <a href="tel:8046126126">Violence support: 804-612-6126</a>
+    <a href="tel:8049720813">Emergency shelter: 804-972-0813</a>
+  </aside>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero" id="home-view">
+      <div class="hero-copy">
+        <p class="eyebrow">Greater Richmond, Virginia</p>
+        <h1>Find the right help.<br>Know what to do next.</h1>
+        <p class="hero-intro">
+          Choose the problem you are facing. The Resource Center will guide you to practical next steps,
+          local organizations, phone numbers, and official websites.
+        </p>
+
+        <form class="search-box" id="search-form" role="search">
+          <label for="resource-search">What do you need help with?</label>
+          <div class="search-row">
+            <input id="resource-search" name="query" type="search"
+              placeholder="Try “rent,” “food pantry,” “grief,” or “debt”"
+              autocomplete="off">
+            <button type="submit">Search</button>
+          </div>
+        </form>
+      </div>
+      <div class="hero-guide" aria-label="How the resource center works">
+        <span class="guide-number">1</span><p>Choose a category</p>
+        <span class="guide-number">2</span><p>Select your situation</p>
+        <span class="guide-number">3</span><p>Call, visit, or apply</p>
+      </div>
+    </section>
+
+    <section class="categories-section" id="categories-section" aria-labelledby="categories-title">
+      <div class="section-heading">
+        <p class="eyebrow">Start here</p>
+        <h2 id="categories-title">What kind of help do you need?</h2>
+      </div>
+      <div class="category-grid" id="category-grid"></div>
+    </section>
+
+    <section class="search-results hidden" id="search-results" aria-live="polite">
+      <div class="view-heading">
+        <div>
+          <p class="eyebrow">Search results</p>
+          <h2 id="search-results-title">Resources</h2>
+        </div>
+        <button class="secondary-button" id="clear-search" type="button">Clear search</button>
+      </div>
+      <div id="search-results-list"></div>
+    </section>
+
+    <section class="category-view hidden" id="category-view" aria-live="polite">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="#home">Home</a><span aria-hidden="true">/</span><span id="breadcrumb-current"></span>
+      </nav>
+      <div id="category-content"></div>
+    </section>
+
+    <section class="verification-note">
+      <h2>Before you go</h2>
+      <p>
+        Programs, eligibility rules, funding, addresses, and hours can change. Call before traveling
+        and use the linked official website for the most current details.
+      </p>
+      <p class="last-reviewed">Resource links and primary phone numbers reviewed July 22, 2026.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Richmond Resource Center</strong></p>
+    <p>This directory provides general information and is not legal, medical, or financial advice.</p>
+    <p>For additional local referrals, dial <a href="tel:211">211</a> or visit
+      <a href="https://211virginia.org/" target="_blank" rel="noopener">211 Virginia</a>.
+    </p>
+  </footer>
+
+  <dialog id="video-dialog" aria-labelledby="video-title">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow">Website walkthrough</p>
+        <h2 id="video-title">How to use the Resource Center</h2>
+      </div>
+      <button class="icon-button" id="close-video" type="button" aria-label="Close video">×</button>
+    </div>
+    <video controls preload="metadata" poster="video-poster.png">
+      <source src="navigation-guide.mp4" type="video/mp4">
+      Your browser does not support video playback.
+    </video>
+    <p class="video-caption">
+      Choose a category, select the situation that best matches your needs, and use the call or website buttons
+      to connect with a provider.
+    </p>
+  </dialog>
+
+  <noscript>
+    <div class="noscript-message">
+      This website needs JavaScript enabled to display the resource directory.
+    </div>
+  </noscript>
+</body>
+</html>
